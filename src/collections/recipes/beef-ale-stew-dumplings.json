@@ -1,0 +1,38 @@
+{
+  "name": "Beef and ale stew with dumplings",
+  "speed": "slow",
+  "tags": ["stew", "bulk"],
+  "tools": ["Dutch oven", "3 mixing bowls", "Plate for dredging"],
+  "ingredients": [
+    "1kg braising steak",
+    "plain white flour",
+    "4 carrots",
+    "2 white onions",
+    "4 celery stalks",
+    "3 Bramley apples",
+    "500ml ale",
+    "1.5l chicken stock",
+    "Herbs: rosemary, bay leaves",
+    "Spices*: 2 cloves, 1 cinnamon stick, 2 star anise",
+    "120g breadcrumbs",
+    "120g beef suet",
+    "120g self-raising flour",
+    "2 tbsp fresh parsley",
+    "2 tbsp milk",
+    "1 egg"
+  ],
+  "directions": [
+    "Preheat the oven to 140°C.",
+    "Dredge and fry the beef. Season flour with salt and pepper. Dredge the beef. Fry the beef in olive/vegetable oil in batches until browned all over. Remove using a slotted spoon and set aside in a mixing bowl.",
+    "Fry the carrots, onions, celery. Fry the carrots, onions and celery until well coloured. Do this in batches so as not to crowd the pan, removing with a slotted spoon.",
+    "Deglaze the pan and recombine. Deglaze the pan with the ale. Return the beef and veg to the pan along with the apples, roughly chopped. If using, add the spices wrapped in muslin. Bring to the boil.",
+    "Add the stock and herbs. Return the mixture to the boil, stir and season.",
+    "Cook in the oven for 2.5-3 hours.",
+    "Prep the dry dumpling ingredients. Mix breadcrumbs, suet, flour and finely chopped parsley with salt and pepper.",
+    "Mix the wets. Whisk together the egg and milk until well combined.",
+    "Combine to form the dough. Make a well in the dry ingredients, gradually pour in the wets, stirring together until it forms a dough. Roll into eight equally-sized balls.",
+    "Add the dumplings. Put the dumplings on the surface of the stew and return to the oven with the lid on for a further 20 minutes.",
+    "Glaze the dumplings and finish. Brush melted butter or oil onto the dumplings and cook without the lid for 10–15 minutes more.",
+    "Stand for 10–20 minutes before serving."
+  ]
+}
