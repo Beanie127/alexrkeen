@@ -1,0 +1,26 @@
+---
+import Layout from "@layouts/Layout.astro";
+import { getCollection } from "astro:content";
+const recipes = await getCollection("recipes");
+const tags = [
+    ...new Set(recipes.map((recipe: any) => recipe.data.tags).flat()),
+];
+---
+
+<Layout title="Recipes" description="A collection of recipes I like">
+    <main class="col-wide">
+        <ul class="card-container">
+            {recipes.map((recipe) => (
+                <li>
+                    <a href={`./recipes/${recipe.id}`}>{recipe.data.name}</a>
+                    <p>Speed: {recipe.data.speed}</p>
+                    {recipe.data.tags ? (
+                        <p>Tags: {recipe.data.tags.join(" ")}</p>
+                    ) : (
+                        ""
+                    )}
+                </li>
+            ))}
+        </ul>
+    </main>
+</Layout>
