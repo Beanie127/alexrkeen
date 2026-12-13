@@ -101,12 +101,14 @@ const { title, description } = Astro.props;
                 src: url("/fonts/CrimsonPro-VariableFont_wght.ttf");
                 font-style: normal;
                 font-weight: 100 900;
+                font-display: swap;
             }
             @font-face {
                 font-family: "Crimson Pro";
                 src: url("/fonts/CrimsonPro-Italic-VariableFont_wght.ttf");
                 font-style: italic;
                 font-weight: 100 900;
+                font-display: swap;
             }
             /* GLOBAL VARIABLES */
 
@@ -360,7 +362,7 @@ const { title, description } = Astro.props;
 
             header {
                 display: flex;
-                block-size: 4rem;
+                min-block-size: 4rem;
                 padding: 1rem;
                 gap: 1rem;
                 align-items: center;
