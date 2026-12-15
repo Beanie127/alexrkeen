@@ -5,7 +5,7 @@ import { rename } from 'node:fs/promises';
 // https://astro.build/config
 
 export default defineConfig({
-	trailingSlash: 'never',
+	trailingSlash: 'ignore',
 	integrations: [
 		{
 			name: 'rename-404',
