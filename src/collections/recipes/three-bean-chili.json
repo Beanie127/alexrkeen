@@ -1,0 +1,28 @@
+{
+  "name": "Three-bean chili",
+  "speed": "slow",
+  "tags": ["vegan", "vegetarian", "bulk"],
+  "tools": ["Dutch oven or saucepan", "Measuring jug"],
+  "ingredients": [
+    "Red or white onion",
+    "Red bell peppers",
+    "Garlic",
+    "Vegetable stock (300ml)",
+    "Tomato puree*",
+    "Chopped tomatoes",
+    "Beans: black beans, kidney beans and borlotti or cannellini beans",
+    "Spices: cumin, coriander, hot smoked paprika, ancho & chipotle chili flakes",
+    "Cocoa powder*",
+    "Rice",
+    "Fresh coriander leaf",
+    "Lime juice",
+    "Crème fraiche, sour cream or yogurt",
+    "Cheese"
+  ],
+  "directions": [
+    "**Sauté the veg.** Finely chop the onion and pepper. Heat vegetable oil in a large pan over medium heat and fry the veg until soft.",
+    "**Add the aromatics.** Stir in the garlic, chili flakes and spices, cooking until fragrant.",
+    "**Build the sauce.** Add the tomato purée and cook off for one minute. Add the stock and chopped tomatoes. Bring to a gentle boil.",
+    "**Simmer the beans.** Rinse and add the beans and cocoa powder. Reduce the heat and simmer uncovered until thick, ~30–60 minutes."
+  ]
+}

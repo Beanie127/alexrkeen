@@ -1,0 +1,22 @@
+{
+  "name": "Leek and lentil gratin",
+  "speed": "moderate",
+  "tags": ["vegetarian"],
+  "tools": ["Dutch oven"],
+  "ingredients": [
+    "3 leeks",
+    "4 garlic cloves",
+    "Herbs of choice",
+    "1 microwave pack puy lentils",
+    "500g crème fraiche",
+    "100g white breadcrumbs",
+    "250g feta"
+  ],
+  "directions": [
+    "Preheat the oven to 180°C.",
+    "Fry the leeks. Fry finely sliced leeks in olive oil or butter until soft.",
+    "Add the aromatics. Add garlic and herbs, cooking until fragrant.",
+    "Add lentils and toppings. Stir through the cooked lentils, crème fraiche and salt to taste. Top with white breadcrumbs and crumbled feta.",
+    "Bake until crisp."
+  ]
+}

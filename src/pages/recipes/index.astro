@@ -1,0 +1,71 @@
+---
+import Layout from "@layouts/Layout.astro";
+import { getCollection } from "astro:content";
+const recipes = await getCollection("recipes");
+const tags = [
+    ...new Set(recipes.map((recipe: any) => recipe.data.tags).flat()),
+];
+const speeds = {
+    quick: "a busy weeknight",
+    moderate: "a succulent meal",
+    slow: "a slow weekend",
+};
+---
+
+<Layout title="Recipes" description="A collection of recipes I like">
+    <main class="col-wide">
+        <ul id="recipe-list" class="card-container">
+            {recipes.map((recipe) => (
+                <li class="recipe-card">
+                    <a href={`/recipes/${recipe.id}`}>{recipe.data.name}</a>
+                    <p>Good for: {speeds[recipe.data.speed]}</p>
+                    {recipe.data.tags ? (
+                        <div class="tag-list">
+                            {recipe.data.tags.map((tag) => (
+                                <span class="tag">{tag}</span>
+                            ))}
+                        </div>
+                    ) : (
+                        ""
+                    )}
+                </li>
+            ))}
+        </ul>
+    </main>
+    <script is:inline>
+        const recipeList = document.querySelector("#recipe-list");
+        const recipeCards = document.querySelectorAll(".recipe-card");
+        function filteredRecipes(searchTerm) {
+            return Array.from(recipeCards).filter((card) =>
+                card.textContent.includes(searchTerm),
+            );
+        }
+
+        function filterRecipes(searchTerm) {
+            recipeCards.forEach((card) => {
+                let match = card.textContent.includes(searchTerm);
+                if (!match) {
+                    card.setAttribute("hidden", "");
+                } else {
+                    card.removeAttribute("hidden");
+                }
+            });
+        }
+    </script>
+</Layout>
+<style>
+    .tag-list {
+        display: flex;
+        gap: 1ch;
+    }
+    .tag {
+        display: inline-block;
+        padding: 0.25ch 0.5ch;
+        background: hsl(from currentColor h s l / 0.05);
+        border: thin solid currentColor;
+        border-radius: 10px;
+        &::before {
+            content: "#";
+        }
+    }
+</style>
