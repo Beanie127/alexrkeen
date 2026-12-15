@@ -1,0 +1,27 @@
+{
+  "name": "Butternut squash soup",
+  "speed": "moderate",
+  "tags": ["vegetarian", "vegan", "soup", "bulk"],
+  "tools": ["Roasting tin/tray", "Dutch oven or saucepan"],
+
+  "ingredients": [
+    "Butternut squash",
+    "Red pepper*",
+    "Sweet potato*",
+    "Carrot*",
+    "1 tbsp clear honey",
+    "1.5l vegetable stock",
+    "2 red or white onions",
+    "Minced garlic and ginger",
+    "Spices: cumin, smoked paprika, cinnamon, grated nutmeg",
+    "Cream, yogurt or crème fraiche",
+    "Crusty bread"
+  ],
+  "directions": [
+    "Preheat the oven to 200°C.",
+    "Roast the veg. Chop butternut and other veggies into 1” pieces. Coat with oil, spices, honey, salt and pepper. Roast in the oven for 45 minutes or until soft and slightly caramelised.",
+    "Fry the onions and aromatics. Gently fry the onions until softened, then add minced garlic and ginger for 1 minute.",
+    "Add the stock to the pan and simmer.",
+    "Add the veg and blend. Blend until sufficiently smooth. Stir through the dairy, season to taste."
+  ]
+}
