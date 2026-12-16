@@ -2,7 +2,7 @@
   "name": "Leek and lentil gratin",
   "speed": "moderate",
   "tags": ["vegetarian"],
-  "tools": ["Dutch oven"],
+  "tools": ["Dutch oven", "roasting dish"],
   "ingredients": [
     "3 leeks",
     "4 garlic cloves",
@@ -16,7 +16,7 @@
     "Preheat the oven to 180°C.",
     "Fry the leeks. Fry finely sliced leeks in olive oil or butter until soft.",
     "Add the aromatics. Add garlic and herbs, cooking until fragrant.",
-    "Add lentils and toppings. Stir through the cooked lentils, crème fraiche and salt to taste. Top with white breadcrumbs and crumbled feta.",
-    "Bake until crisp."
+    "Add lentils and crème fraiche. Stir through the cooked lentils, crème fraiche and salt to taste.",
+    "Top and bake until crisp. Transfer to a roasting dish. Top with white breadcrumbs and crumbled feta. Bake for ~15 minutes, until crisp on top."
   ]
 }

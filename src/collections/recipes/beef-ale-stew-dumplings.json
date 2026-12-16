@@ -1,7 +1,7 @@
 {
   "name": "Beef and ale stew with dumplings",
   "speed": "slow",
-  "tags": ["stew", "bulk"],
+  "tags": ["soup/stew", "bulk"],
   "tools": ["Dutch oven", "3 mixing bowls", "Plate for dredging"],
   "ingredients": [
     "1kg braising steak",

@@ -1,0 +1,23 @@
+{
+  "name": "Spinach, lentil and butter bean soup",
+  "speed": "moderate",
+  "tools": ["saucepan"],
+  "tags": ["vegetarian", "vegan", "soup/stew", "bulk"],
+  "ingredients": [
+    "olive oil",
+    "1 red onion",
+    "4 garlic cloves",
+    "1 tsp turmeric",
+    "150g dried red lentils",
+    "1.5l vegetable stock",
+    "250g frozen spinach",
+    "Herbs: 1 tsp dried mint, 2 sprigs fresh thyme, bay leaf",
+    "700g butter beans"
+  ],
+  "directions": [
+    "Soften the onion. Heat olive oil and cook the onion on a low heat for 10 minutes.",
+    "Cook aromatics. Add the garlic and turmeric and cook until fragrant.",
+    "Add lentils, spinach and stock. Rinse the lentils until water runs clear. Add along with spinach, stock, mint, bay leaf an thyme. Bring up to a simmer and cook for 20 minutes.",
+    "Add the beans. Rinse and drain the beans if canned, then add to the pot. Season generously with salt and pepper, then simmer for another 5–10 minutes until soft."
+  ]
+}

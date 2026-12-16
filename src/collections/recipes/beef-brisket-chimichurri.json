@@ -1,0 +1,30 @@
+{
+  "name": "Slow cooker beef brisket with chimichurri",
+  "speed": "slow",
+  "tags": ["bulk"],
+  "tools": ["slow cooker", "frying pan"],
+  "ingredients": [
+    "1kg beef brisket",
+    "1 white onion",
+    "1 carrot",
+    "12 garlic cloves",
+    "125ml chicken stock",
+    "125ml red wine",
+    "2 tbsp white wine vinegar",
+    "50g fresh parsley",
+    "oregano",
+    "sea salt",
+    "1 tsp black pepper",
+    "chili flakes",
+    "350g cherry tomatoes*"
+  ],
+  "directions": [
+    "Sear the brisket. Season the beef with salt and pepper. Heat olive oil in a frying pan over medium-high heat. Sear the brisket, turning until deep golden brown on each side, about 5 minutes per side. Transfer the brisket to a plate.",
+    "Sauté the veg. Pour off most of the fat and return to the heat. Add the onion and carrot and sauté until lightly coloured.",
+    "Add the aromatics. Add half the garlic cloves, crushed, and 1 tsp oregano and cook until fragrant.",
+    "Deglaze the pan with the wine.",
+    "Load the slow cooker. Add the contents of the pan to the slow cooker, pour in the stock and place the brisket on top. Cook on low for 9 hours, turning halfway through.",
+    "Make the chimichurri. Blitz parsley, the remaining garlic cloves and 2 tbsp oregano, then transfer to a bowl and mix in olive oil, 2 tsp sea salt, 1 tsp cracked black pepper and a pinch of chili flakes.",
+    "Rest and serve. Let the brisket rest for 5–10 minutes on a chopping board. Cut the brisket into thick slickes, crosswise against the grain. Serve with some of the braising liquid. Stir the vinegar into the chimichurri, then drizzle on the brisket. Optionally, serve with halved cherry tomatoes."
+  ]
+}
